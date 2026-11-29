@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="text" id="studentName" placeholder="Enter your name">
+    <button onclick="showName()">Submit</button>
+    <p id="result"></p>
+
+    <script>
+        function showName() {
+            let name = document.getElementById("studentName").value;
+            document.getElementById("result").textContent =
+                "Hello, " + name + "! Welcome to the class.";
+        }
+    </script>
+</body>
+</html>

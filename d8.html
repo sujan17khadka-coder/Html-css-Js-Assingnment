@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <ul id="students">
+        <li>Ram</li>
+        <li>Sita</li>
+        <li>Hari</li>
+        <li>Gita</li>
+        <li>Shyam</li>
+    </ul>
+
+    <button onclick="removeLastStudent()">Remove Last Student</button>
+
+    <script>
+        function removeLastStudent() {
+            let list = document.getElementById("students");
+
+            if (list.lastElementChild !== null) {
+                list.lastElementChild.remove();
+            } else {
+                alert("The list is already empty.");
+            }
+        }
+    </script>
+</body>
+</html>

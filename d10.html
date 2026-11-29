@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .styled {
+            background-color: lightgray;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">JavaScript DOM</h1>
+    <p id="paragraph">This paragraph will be styled using JavaScript.</p>
+    <button onclick="applyStyling()">Apply Styling</button>
+
+    <script>
+        function applyStyling() {
+            document.getElementById("heading").style.color = "blue";
+            document.getElementById("paragraph").classList.add("styled");
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Student Management System</h1>
+
+    <input id="studentName" placeholder="Student Name"><br><br>
+    <input id="rollNumber" placeholder="Roll Number"><br><br>
+    <input id="section" placeholder="Section"><br><br>
+    <input id="age" type="number" placeholder="Age"><br><br>
+    <input id="address" placeholder="Address"><br><br>
+    <input id="phone" placeholder="Phone Number"><br><br>
+
+    <button onclick="addStudent()">Add Student</button>
+    <button onclick="clearForm()">Clear Form</button>
+
+    <p id="message"></p>
+    <ul id="studentList"></ul>
+
+    <script>
+        function addStudent() {
+            let name = document.getElementById("studentName").value.trim();
+            let roll = document.getElementById("rollNumber").value.trim();
+            let section = document.getElementById("section").value.trim();
+            let age = document.getElementById("age").value.trim();
+            let address = document.getElementById("address").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+
+            if (!name || !roll || !section || !age || !address || !phone) {
+                document.getElementById("message").textContent =
+                    "Please fill in all fields.";
+                return;
+            }
+
+            let li = document.createElement("li");
+            li.textContent = name + " | Roll: " + roll +
+                " | Section: " + section + " | Age: " + age +
+                " | Address: " + address + " | Phone: " + phone;
+
+            document.getElementById("studentList").appendChild(li);
+            document.getElementById("message").textContent =
+                "Student added successfully.";
+            clearForm();
+        }
+
+        function clearForm() {
+            document.getElementById("studentName").value = "";
+            document.getElementById("rollNumber").value = "";
+            document.getElementById("section").value = "";
+            document.getElementById("age").value = "";
+            document.getElementById("address").value = "";
+            document.getElementById("phone").value = "";
+        }
+    </script>
+</body>
+</html>

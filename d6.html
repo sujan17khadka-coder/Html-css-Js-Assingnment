@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <img id="myImage"
+         src="https://placecats.com/300/200"
+         alt="Cat" width="300">
+
+    <br>
+    <button onclick="changeImage()">Change Image</button>
+
+    <script>
+        function changeImage() {
+            let image = document.getElementById("myImage");
+            image.src = "https://placedog.net/300/200";
+            image.alt = "Dog";
+        }
+    </script>
+</body>
+</html>

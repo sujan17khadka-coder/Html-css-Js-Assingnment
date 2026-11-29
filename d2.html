@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <p id="message">Change my background color.</p>
+
+    <button onclick="changeColor('red')">Red</button>
+    <button onclick="changeColor('green')">Green</button>
+    <button onclick="changeColor('blue')">Blue</button>
+
+    <script>
+        function changeColor(color) {
+            document.getElementById("message").style.backgroundColor = color;
+        }
+    </script>
+</body>
+</html>

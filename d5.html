@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1 id="count">0</h1>
+
+    <button onclick="increment()">Increment</button>
+    <button onclick="decrement()">Decrement</button>
+    <button onclick="resetCount()">Reset</button>
+
+    <script>
+        let count = 0;
+
+        function displayCount() {
+            document.getElementById("count").textContent = count;
+        }
+
+        function increment() {
+            count++;
+            displayCount();
+        }
+
+        function decrement() {
+            count--;
+            displayCount();
+        }
+
+        function resetCount() {
+            count = 0;
+            displayCount();
+        }
+    </script>
+</body>
+</html>
